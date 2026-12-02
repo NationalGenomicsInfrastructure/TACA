@@ -1,5 +1,9 @@
 # TACA Version Log
 
+## 20261201.1
+
+Add min version for six for compatibility with cloudant
+
 ## 20261126.1
 
 Add option to exclude unclassified from ONT tar

@@ -1,3 +1,3 @@
 """Main TACA module"""
 
-__version__ = "1.6.32"
+__version__ = "1.6.33"
