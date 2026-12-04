@@ -11,10 +11,15 @@ from taca.utils.config import CONFIG
 logger = logging.getLogger(__name__)
 
 
-def get_flowcell_object(flowcell, project, include_pod5=False):
+def get_flowcell_object(
+    flowcell, project, include_pod5=False, exclude_unclassified=False
+):
     if re.match(filesystem.RUN_RE_ONT, flowcell):
         return NanoporeFlowcell(
-            flowcell=flowcell, project_id=project, include_pod5=include_pod5
+            flowcell=flowcell,
+            project_id=project,
+            include_pod5=include_pod5,
+            exclude_unclassified=exclude_unclassified,
         )
     elif re.match(filesystem.RUN_RE_ILLUMINA, flowcell):
         return IlluminaFlowcell(flowcell=flowcell, project_id=project)
