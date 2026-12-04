@@ -1,5 +1,9 @@
 # TACA Version Log
 
+##20261204.1
+
+Argument bugfix + remove 6 due to different miarka deployment workaround
+
 ## 20261201.1
 
 Add min version for six for compatibility with cloudant
